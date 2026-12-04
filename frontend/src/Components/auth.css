@@ -1,0 +1,135 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap");
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 72px 20px 40px;
+  background: #fff;
+  font-family: "Montserrat", system-ui, sans-serif;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-logo {
+  display: block;
+  width: 120px;
+  height: auto;
+  margin: 0 auto 28px;
+}
+
+.auth-title {
+  margin: 0 0 32px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 500;
+  color: #8a8a8a;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.auth-label {
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a237e;
+}
+
+.auth-input {
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid #555;
+  border-radius: 14px;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  color: #222;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.auth-input:focus {
+  border-color: #0054a6;
+  box-shadow: 0 0 0 3px rgba(0, 84, 166, 0.18);
+}
+
+.auth-hint {
+  margin: -6px 0 22px;
+  max-width: 320px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #777;
+}
+
+.auth-forgot {
+  align-self: flex-end;
+  margin: -6px 0 22px;
+  font-size: 11px;
+  color: #777;
+  text-decoration: underline;
+}
+
+.auth-forgot:hover {
+  color: #0054a6;
+}
+
+.auth-btn {
+  height: 44px;
+  border: 0;
+  border-radius: 14px;
+  background: #0054a6;
+  color: #fff;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.auth-btn:hover:not(:disabled) {
+  background: #00428a;
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-btn:focus-visible {
+  outline: 3px solid rgba(0, 84, 166, 0.35);
+  outline-offset: 2px;
+}
+
+.auth-msg {
+  margin: 0 0 16px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.auth-msg.error {
+  background: #fdecea;
+  color: #b3261e;
+}
+
+.auth-msg.success {
+  background: #e8f5e9;
+  color: #1b5e20;
+}
+
+.auth-back {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  text-decoration: underline;
+}
